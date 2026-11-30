@@ -2,3 +2,6 @@
 __pycache__/
 *.py[cod]
 .DS_Store
+
+# Instructor handout kept local only (repo is public)
+docs/BME303_Group_Project_Fall2026.pdf
